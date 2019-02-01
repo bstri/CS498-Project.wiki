@@ -7,7 +7,7 @@ The project we will create and design is an interactive calendar.  The calendar 
 The project will be coded in Python and use programs like "Jenkins" to enable us to test and compile the code. We will use a relational database to store calendar appointments, such as Firebird or MySQL. Regarding scraping, the libraries BeautifulSoup and LXML will be used for parsing HTML. TKinter will be used for designing the GUI elements. The program will be used on computers.
 
 ### Feasibility
-We believe this is feasible due to the experience the team brings with these topics.  Each member has experience with Python and several of the libraries that we believe will be needed for this project such as those used for scraping. The foundation is simple enough to have something working early and then add as many features as possible while we have the time, thus making this project attainable.
+We believe this is feasible due to the experience the team brings with these topics.  Each member has experience with Python and several of the libraries that we believe will be needed for this project such as those used for scraping. The foundation is simple enough to have something working early and then add as many features as possible while we have the time, thus making this project attainable. One risk would be that if we implement the scraping feature, UK could change their website, potentially breaking the feature.
 ***
 
 **Iteration 1:** Creating the calendar GUI and code.
