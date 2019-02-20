@@ -3,7 +3,7 @@ Hours per Unit: 1 <br>
 Hours per Week: 20 <br>
 
 ## User Stories
-Title: Switch Months <br>
+<b>Title: Switch Months </b><br>
 Priority: <br>
 Units(Story Points): 3<br>
 As a user of the calendar application, I want to switch months by clicking forward and back buttons<br>
