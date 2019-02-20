@@ -8,42 +8,42 @@ Priority: <br>
 Units(Story Points): 3<br>
 As a user of the calendar application, I want to switch months by clicking forward and back buttons<br>
 
-<b>Title: Monthly Summary</b> <br>
+<b>Title: Monthly Summary </b><br>
 Priority: <br>
 Units(Story Points): 5<br>
 As a user of the calendar application, I want to be able to see a summary of each day's events in a monthly view <br>
 
-Title: Add Events <br>
+<b>Title: Add Events </b><br>
 Priority: <br>
 Units(Story Points): <br>
 As a user of the calendar application, I want to be able to enter new events to my calendar <br>
 
-Title: Add Event Attributes <br>
+<b>Title: Add Event Attributes </b><br>
 Priority: <br>
 Units(Story Points): <br>
 As a user of the calendar application, I want to be able to add attributes to my saved events such as time, location, and repetition <br>
 
-Title: Task View <br>
+<b>Title: Task View </b><br>
 Priority: <br>
 Units(Story Points): <br>
 As a user of the calendar application, I want to have a separate task view that is concise <br>
 
-Title: Add UK Class Times <br>
+<b>Title: Add UK Class Times </b><br>
 Priority:  <br>
 Units(Story Points): <br>
 As a user who is a UK student, I would like to have my class times added automatically if I enter in my class codes <br>
 
-Title: Event View <br>
+<b>Title: Event View </b><br>
 Priority: <br>
 Units(Story Points): <br>
 As a user of the calendar application, I want to be able to see a concise list of events for a given time period <br>
 
-Title: Event Sharing <br>
+<b>Title: Event Sharing </b><br>
 Priority: <br>
 Units(Story Points): <br>
 As a user of the calendar application who plans events, I would like to share events with other users <br>
 
-Title: Event Saving <br>
+<b>Title: Event Saving </b><br>
 Priority: <br>
 Units(Story Points): <br>
 As a user I want to be able to have appointments I enter saved to my computer for when I open the calendar application next time <br>
