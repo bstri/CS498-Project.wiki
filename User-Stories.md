@@ -8,7 +8,7 @@ Priority: <br>
 Units(Story Points): 3<br>
 As a user of the calendar application, I want to switch months by clicking forward and back buttons<br>
 
-Title: Monthly Summary <br>
+#### Title: Monthly Summary <br>
 Priority: <br>
 Units(Story Points): 5<br>
 As a user of the calendar application, I want to be able to see a summary of each day's events in a monthly view <br>
