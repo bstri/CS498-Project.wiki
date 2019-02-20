@@ -23,6 +23,16 @@ Priority: <br>
 Units(Story Points): <br>
 As a user of the calendar application, I want to be able to add attributes to my saved events such as time, location, and repetition <br>
 
+<b>Title: Add Event Tags </b><br>
+Priority: <br>
+Units(Story Points): <br>
+As a user of the calendar application, I want to be able to add tags to my saved events for filtering purposes. <br>
+
+<b>Title: Event Filtering </b><br>
+Priority: <br>
+Units(Story Points): <br>
+As a user I want to be able to filter which events display based on theirs attributes/tags.<br>
+
 <b>Title: Task View </b><br>
 Priority: <br>
 Units(Story Points): <br>
@@ -47,5 +57,11 @@ As a user of the calendar application who plans events, I would like to share ev
 Priority: <br>
 Units(Story Points): <br>
 As a user I want to be able to have appointments I enter saved to my computer for when I open the calendar application next time <br>
+
+<b>Title: Event History </b><br>
+Priority: <br>
+Units(Story Points): <br>
+As a user I want to be able to view events that I have marked as completed <br>
+
 
 ## Iteration 1
