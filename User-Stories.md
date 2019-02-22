@@ -2,11 +2,16 @@
 Hours per Unit: 1 <br>
 Hours per Week: 7 <br>
 
-## User Stories
-<b>Title: Switch Months </b><br>
+## Upcoming User Stories
+<b>Title: Verbose Day View </b><br>
 Priority: 1<br>
-Units: 2<br>
-As a user of the calendar application, I want to switch months by clicking forward and back buttons<br>
+Units: 5<br>
+As a user of the calendar application, I want to be able to click on a day and have a detailed view of its events<br>
+
+<b>Title: Resizable Monthly View </b><br>
+Priority: 2<br>
+Units: 3<br>
+As a user of the calendar application, I want to be able to easily resize the monthly view<br>
 
 <b>Title: Monthly Summary </b><br>
 Priority: 1<br>
@@ -68,3 +73,9 @@ As a user I want to be able to view events that I have marked as completed <br>
 * Event Saving
 * Switch Months
 * Monthly Summary
+
+## Completed User Stories
+<b>Title: Switch Months </b><br>
+Priority: 1<br>
+Units: 2<br>
+As a user of the calendar application, I want to switch months by clicking forward and back buttons<br>
