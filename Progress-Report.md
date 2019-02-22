@@ -6,5 +6,5 @@ Program.cs: Main program, controls the flow of the application
 
 ## Tasks Completed
 * Monthly view calendar design
-* * Grid of days, dynamically numbered based on month and year
-* * Ability to switch months
+  * Grid of days, dynamically numbered based on month and year
+  * Ability to switch months
