@@ -7,13 +7,18 @@ Hours per Week: 7 <br>
 Priority: 1<br>
 Units: 5<br>
 As a user of the calendar application, I want to be able to click on a day and have a detailed view of its events<br>
+_Popup a window (preferably a dialog) where the events are detailed top to bottom in order of increasing time_<br>
+_Show event description in the same format it was written in (with tabs and newlines)_<br>
+_Put long form date at the top of this popup window_<br>
+_Buttons on each event that will delete the event, which will need to interface with the database and update MonthlyView_
 
 <b>Title: Resizable Monthly View </b><br>
-Priority: 2<br>
+Priority: 3<br>
 Units: 3<br>
 As a user of the calendar application, I want to be able to easily resize the monthly view<br>
+_Current (default) resizing is too laggy due to the table layout_
 
-<b>Title: Monthly Summary </b><br>
+<b>Title: Monthly Event Summary </b><br>
 Priority: 1<br>
 Units: 5<br>
 As a user of the calendar application, I want to be able to see a summary of each day's events in a monthly view <br>
@@ -22,6 +27,23 @@ As a user of the calendar application, I want to be able to see a summary of eac
 Priority: 1<br>
 Units: 5 <br>
 As a user of the calendar application, I want to be able to enter new events to my calendar <br>
+_Create form to enter this information_<br>
+_Add button to monthly view to access this form_<br>
+_Have form interface with the database_
+
+<b>Title: Add Project </b><br>
+Priority: 2<br>
+Units: 5 <br>
+As a user I want to be able to define projects <br>
+_Create form to enter this information_<br>
+_Add button to monthly view to access this form_<br>
+_Have form interface with database_<br>
+_Add Project table to database_
+
+<b>Title: Monthly Project Summary </b><br>
+Priority: 1<br>
+Units: 5<br>
+As a user of the calendar application, I want to be able to see a summary of projects in a monthly view <br>
 
 <b>Title: Add Event Attributes </b><br>
 Priority: 2<br>
@@ -49,7 +71,7 @@ Units: 8 <br>
 As a user who is a UK student, I would like to have my class times added automatically if I enter in my class codes <br>
 
 <b>Title: Event View </b><br>
-Priority: 2<br>
+Priority: 3<br>
 Units: 5 <br>
 As a user of the calendar application, I want to be able to see a concise list of events for a given time period <br>
 
@@ -68,11 +90,13 @@ Priority: 3<br>
 Units: 5 <br>
 As a user I want to be able to view events that I have marked as completed <br>
 
-
 ## Iteration 1
 * Event Saving
 * Switch Months
-* Monthly Summary
+
+## Iteration 2
+* Monthly Event Summary
+* Add Events
 
 ## Completed User Stories
 <b>Title: Switch Months </b><br>
