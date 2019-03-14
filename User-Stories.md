@@ -41,14 +41,14 @@ _Have form interface with database_<br>
 _Add Project table to database_
 
 <b>Title: Monthly Project Summary </b><br>
-Priority: 1<br>
+Priority: 2<br>
 Units: 5<br>
 As a user of the calendar application, I want to be able to see a summary of projects in a monthly view <br>
 
 <b>Title: Add Event Attributes </b><br>
 Priority: 2<br>
 Units: 5 <br>
-As a user of the calendar application, I want to be able to add attributes to my saved events such as time, location, and repetition <br>
+As a user of the calendar application, I want to be able to add attributes to my saved events such as location and repetition <br>
 
 <b>Title: Add Event Tags </b><br>
 Priority: 2<br>
