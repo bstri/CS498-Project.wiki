@@ -11,4 +11,12 @@
   * Ability to switch months
   * Labels for days of the week
   * Add event button
+
 * Add Event form designed
+
+* Interaction between calendar and database
+ * Can no go between Event and sql_row
+ * Can display appointments in the appropriate day space
+
+* Current day highlighting
+
