@@ -27,7 +27,7 @@ _Add button to monthly view to access this form_<br>
 _Have form interface with database_<br>
 _Add Project table to database_
 
-<b>Title: Display Project </br><br>
+<b>Title: Display Project </b><br>
 Priority: 2<br>
 Units: 3 <br>
 As a user I want to be able to view the <br>
