@@ -7,11 +7,11 @@ Hours per Week: 7 <br>
 Priority: 1<br>
 Units: 8<br>
 As a user of the calendar application, I want to be able to click on a day and have a detailed view of its events<br>
-_Popup a window (preferably a dialog) where the events are detailed top to bottom in order of increasing time_<br>
-_Show event description in the same format it was written in (with tabs and newlines)_<br>
-_Put long form date at the top of this popup window_<br>
-_Buttons on each event that will delete the event, which will need to interface with the database and update MonthlyView_<br>
-_Ability to edit events--their name, date and/or time, description.. This can simply delete the old event and put a new one in by popping up the AddEvent form with all the forms being pre-set to the event being edited. Update the verbose view and monthlyview once the edit is finished_
+* Popup a window (preferably a dialog) where the events are detailed top to bottom in order of increasing time<br>
+* Show event description in the same format it was written in (with tabs and newlines)<br>
+* Put long form date at the top of this popup window<br>
+* Buttons on each event that will delete the event, which will need to interface with the database and update MonthlyView_<br>
+* Ability to edit events--their name, date and/or time, description.. This can simply delete the old event and put a new one in by popping up the AddEvent form with all the forms being pre-set to the event being edited. Update the verbose view and monthlyview once the edit is finished
 
 <b>Title: Event Saving </b><br>
 Priority: 1<br>
