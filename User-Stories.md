@@ -22,10 +22,10 @@ As a user I want to be able to have appointments I enter saved to my computer fo
 Priority: 2<br>
 Units: 5 <br>
 As a user I want to be able to define projects <br>
-_Create form to enter this information_<br>
-_Add button to monthly view to access this form_<br>
-_Have form interface with database_<br>
-_Add Project table to database_
+* Create form to enter this information<br>
+* Add button to monthly view to access this form<br>
+* Have form interface with database<br>
+* Add Project table to database
 
 <b>Title: Display Project </b><br>
 Priority: 2<br>
