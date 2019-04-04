@@ -1,12 +1,11 @@
-We mainly discussed what needed to be done going forward.  The top four user stories where decided to be the most important and split accordingly.
+We mainly discussed what needed to be done going forward.  The top four user stories were decided to be the most important and split accordingly.
 
-Our Goals where:
+Our Goals were:
 * Assigning responsibility to the user stories
 * Discuss what needed to be done after iteration 3
-* Discuss if there where any dependencies
+* Discuss if there were any dependencies
 
 We accomplished:
-* Nothing
 * Splitting responsibility
    * Bradley     Daily Verbose View
    * Brandon     Add Project
