@@ -19,19 +19,6 @@ Units: 3<br>
 As a user of the calendar application, I want to be able to easily resize the monthly view<br>
 _Current (default) resizing is too laggy due to the table layout_
 
-<b>Title: Monthly Event Summary </b><br>
-Priority: 1<br>
-Units: 5<br>
-As a user of the calendar application, I want to be able to see a summary of each day's events in a monthly view <br>
-
-<b>Title: Add Events </b><br>
-Priority: 1<br>
-Units: 5 <br>
-As a user of the calendar application, I want to be able to enter new events to my calendar <br>
-_Create form to enter this information_<br>
-_Add button to monthly view to access this form_<br>
-_Have form interface with the database_
-
 <b>Title: Add Project </b><br>
 Priority: 2<br>
 Units: 5 <br>
@@ -104,3 +91,17 @@ As a user I want to be able to view events that I have marked as completed <br>
 Priority: 1<br>
 Units: 2<br>
 As a user of the calendar application, I want to switch months by clicking forward and back buttons<br>
+
+<b>Title: Monthly Event Summary </b><br>
+Priority: 1<br>
+Units: 5<br>
+As a user of the calendar application, I want to be able to see a summary of each day's events in a monthly view <br>
+
+<b>Title: Add Events </b><br>
+Priority: 1<br>
+Units: 5 <br>
+As a user of the calendar application, I want to be able to enter new events to my calendar <br>
+_Create form to enter this information_<br>
+_Add button to monthly view to access this form_<br>
+_Have form interface with the database_
+
