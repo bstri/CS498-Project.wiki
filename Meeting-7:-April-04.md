@@ -7,10 +7,10 @@ Our Goals were:
 
 We accomplished:
 * Splitting responsibility
-   * Bradley     Daily Verbose View
-   * Brandon     Add Project
-   * Ben         Monthly Project View
-   * Jack        Event Saving
+   * Bradley -    Daily Verbose View
+   * Brandon -    Add Project
+   * Ben -        Monthly Project View
+   * Jack -       Event Saving
 * Briefly discussed what the timeline was after iteration 3
 
 For next time:
