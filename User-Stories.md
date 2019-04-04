@@ -13,11 +13,10 @@ _Put long form date at the top of this popup window_<br>
 _Buttons on each event that will delete the event, which will need to interface with the database and update MonthlyView_<br>
 _Ability to edit events--their name, date and/or time, description.. This can simply delete the old event and put a new one in by popping up the AddEvent form with all the forms being pre-set to the event being edited. Update the verbose view and monthlyview once the edit is finished_
 
-<b>Title: Resizable Monthly View </b><br>
-Priority: 3<br>
-Units: 3<br>
-As a user of the calendar application, I want to be able to easily resize the monthly view<br>
-_Current (default) resizing is too laggy due to the table layout_
+<b>Title: Event Saving </b><br>
+Priority: 1<br>
+Units: 3 <br>
+As a user I want to be able to have appointments I enter saved to my computer for when I open the calendar application next time <br>
 
 <b>Title: Add Project </b><br>
 Priority: 2<br>
@@ -53,6 +52,12 @@ Priority: 2<br>
 Units: 5 <br>
 As a user of the calendar application, I want to have a separate task view that is concise <br>
 
+<b>Title: Resizable Monthly View </b><br>
+Priority: 3<br>
+Units: 3<br>
+As a user of the calendar application, I want to be able to easily resize the monthly view<br>
+_Current (default) resizing is too laggy due to the table layout_
+
 <b>Title: Add UK Class Times </b><br>
 Priority: 3<br>
 Units: 8 <br>
@@ -67,11 +72,6 @@ As a user of the calendar application, I want to be able to see a concise list o
 Priority: 3<br>
 Units: 3 <br>
 As a user of the calendar application who plans events, I would like to share events with other users <br>
-
-<b>Title: Event Saving </b><br>
-Priority: 1<br>
-Units: 3 <br>
-As a user I want to be able to have appointments I enter saved to my computer for when I open the calendar application next time <br>
 
 <b>Title: Event History </b><br>
 Priority: 3<br>
