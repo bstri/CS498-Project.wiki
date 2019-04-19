@@ -16,10 +16,15 @@
   * Ability to switch months
   * Labels for days of the week
   * Add event button
+  * Add project button
 
 * Add Event form designed
 
 * Add Project form designed
+
+* Delete Event option added
+
+* Edit Event option added
 
 * Verbose day view added
 
