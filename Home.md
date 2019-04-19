@@ -12,8 +12,8 @@ We believe this is feasible due to the experience the team brings with these top
 
 **Iteration 1:** Creating the calendar GUI and code.
 
-**Iteration 2:** Creating the feature to allow the user to make "Projects" and "Classes" and assignments that allow the user to keep track of when they are due, and what needs to be done. 
+**Iteration 2:** Creating the feature to allow the user to make "appointments" and have those appear on the calendar and persist through different sessions of the program.
 
-**Iteration 3:** Tag functionality. Creating a feature that scrapes the course catalog and allows the user to create a schedule from the courses.
+**Iteration 3:** Creating the feature to allow the user to make "projects" and have those cascade across the calendar based on how long the project is ongoing.
 
-**Final Presentation:** 
+**Final Presentation** 
