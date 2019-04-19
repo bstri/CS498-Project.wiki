@@ -15,7 +15,7 @@ We discussed implementation of written code, edited some together based on this 
 * Divided the remaining workload for iteration 1.
 * Made sure everyone understood where the project was at, and where it was heading.
 
-# For next time
+## For next time
 * Make sure decisions we made turned out to be feasible.
 * Continue planning and dividing.
 * Prepare for group MP.
