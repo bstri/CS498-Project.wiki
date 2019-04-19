@@ -1,6 +1,6 @@
 # Preparing for presentation
 
-Worked On: 
+## Goals: 
 * Finalize Presentation Slides
 * Finalize Code Version for Demo
 
