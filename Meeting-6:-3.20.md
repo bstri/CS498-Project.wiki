@@ -9,11 +9,11 @@
 
 We got together with the primary intention of wrapping iteration 2 up.
 
-# Achieved:
+## Achieved:
 * We got the database into a more functional state, although still have issues with the database persisting.
 * We got the interaction between events and database relations to a functional state.
 * We got current-day highlighting to work.
 
-# For next time:
+## For next time:
 * We did not fully get the monthly view to display appointments from the database.
 * After much research we did not find a good way to auto-build due to our choice of c# among other things.
