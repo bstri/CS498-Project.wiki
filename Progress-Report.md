@@ -19,9 +19,16 @@
 
 * Add Event form designed
 
+* Add Project form designed
+
+* Verbose day view added
+
 * Interaction between calendar and database
- * Can no go between Event and sql_row
+ * Can now go between Event and sqlRow
  * Can display appointments in the appropriate day space
+ * Can now go between Project and projectRow
+ * Can display projects in the appropriate day space
 
 * Current day highlighting
+* Project cascade/coloring
 
