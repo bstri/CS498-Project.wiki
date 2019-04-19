@@ -7,6 +7,8 @@
 * **DbManager.cs**: Interface with the database responsible for storing the calendar events
 * **DayFrame.cs**: Class inheriting from Panel that MonthlyView controls and inserts into each grid cell, responsible for displaying day of month number and a summary of the day's events
 * **Program.cs**: Main program, controls the flow of the application
+* **DayFrameTest.cs**: Contains the tests for the main part of the calendar.
+* **DbManagerTest.cs**: Contains the tests for the database.
 
 ## Tasks Completed
 * Monthly view calendar design
