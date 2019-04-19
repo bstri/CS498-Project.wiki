@@ -5,7 +5,7 @@
 * Split up these responsibilities among group members
 
 ## Attributions
-Final Refactoring of Code: Jack Jaquish
-Final Commenting of Code: All
-Documentation: Brad Stephenson, Ben Stringer
-Final User Stories: Brandon Delap, Ben Stringer
+Final Refactoring of Code: Jack Jaquish <br>
+Final Commenting of Code: All <br>
+Documentation: Brad Stephenson, Ben Stringer <br>
+Final User Stories: Brandon Delap, Ben Stringer <br>
