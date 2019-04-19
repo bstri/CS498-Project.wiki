@@ -66,9 +66,9 @@ As a user of the calendar application, I want to be able to see a summary of eac
 Priority: 1<br>
 Units: 5 <br>
 As a user of the calendar application, I want to be able to enter new events to my calendar <br>
-_Create form to enter this information_<br>
-_Add button to monthly view to access this form_<br>
-_Have form interface with the database_
+* Create form to enter this information<br>
+* Add button to monthly view to access this form<br>
+* Have form interface with the database
 
 <b>Title: Verbose Day View </b><br>
 Priority: 1<br>
