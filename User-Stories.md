@@ -4,12 +4,6 @@ Hours per Week: 7 <br>
 
 ## Upcoming User Stories
 
-<b>Title: Display Project </b><br>
-Priority: 2<br>
-Units: 3 <br>
-As a user I want to be able to view the <br>
-projects that I have added to my calendar<br>
-
 <b>Title: Monthly Project Summary </b><br>
 Priority: 2<br>
 Units: 5<br>
@@ -35,31 +29,10 @@ Priority: 2<br>
 Units: 5 <br>
 As a user of the calendar application, I want to have a separate task view that is concise <br>
 
-<b>Title: Resizable Monthly View </b><br>
-Priority: 3<br>
-Units: 3<br>
-As a user of the calendar application, I want to be able to easily resize the monthly view<br>
-_Current (default) resizing is too laggy due to the table layout_
-
 <b>Title: Add UK Class Times </b><br>
 Priority: 3<br>
 Units: 8 <br>
 As a user who is a UK student, I would like to have my class times added automatically if I enter in my class codes <br>
-
-<b>Title: Event View </b><br>
-Priority: 3<br>
-Units: 5 <br>
-As a user of the calendar application, I want to be able to see a concise list of events for a given time period <br>
-
-<b>Title: Event Sharing </b><br>
-Priority: 3<br>
-Units: 3 <br>
-As a user of the calendar application who plans events, I would like to share events with other users <br>
-
-<b>Title: Event History </b><br>
-Priority: 3<br>
-Units: 5 <br>
-As a user I want to be able to view events that I have marked as completed <br>
 
 ## Iteration 1
 * Event Saving
@@ -73,7 +46,10 @@ As a user I want to be able to view events that I have marked as completed <br>
 * Verbose Day View
 * Verbose Day View Features
 * Event Saving
+
+## Post Iteration 3
 * Add Project
+* Display Project
 
 ## Completed User Stories
 <b>Title: Switch Months </b><br>
@@ -122,5 +98,12 @@ As a user I want to be able to define projects <br>
 * Add button to monthly view to access this form<br>
 * Have form interface with database<br>
 * Add Project table to database
+
+<b>Title: Display Project </b><br>
+Priority: 2<br>
+Units: 3 <br>
+As a user I want to be able to view the <br>
+projects that I have added to my calendar<br>
+
 
 
