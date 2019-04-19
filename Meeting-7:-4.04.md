@@ -8,7 +8,7 @@
 We mainly discussed what needed to be done going forward.  The top four user stories were decided to be the most important and split accordingly.
 
 
-# Accomplished:
+## Accomplished:
 * Splitting responsibility
    * Bradley -    Daily Verbose View
    * Brandon -    Add Project
@@ -16,7 +16,7 @@ We mainly discussed what needed to be done going forward.  The top four user sto
    * Jack -       Event Saving
 * Briefly discussed what the timeline was after iteration 3
 
-# For next time:
+## For next time:
 
 * Discuss what needs to be done after iteration 3
 * Discuss any problems that could crop up
