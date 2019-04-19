@@ -69,6 +69,12 @@ As a user I want to be able to view events that I have marked as completed <br>
 * Monthly Event Summary
 * Add Events
 
+## Iteration 3
+* Verbose Day View
+* Verbose Day View Features
+* Event Saving
+* Add Project
+
 ## Completed User Stories
 <b>Title: Switch Months </b><br>
 Priority: 1<br>
