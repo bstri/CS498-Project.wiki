@@ -1,4 +1,4 @@
-#Finalizing Things For Submission
+# Finalizing Things For Submission
 
 ## Goals
 * Define what needs to be completed for the final submission on Friday
