@@ -10,3 +10,6 @@ We completed MP2 after approximately 4 hours.  There was some difficulty with ge
 * Discussed MP2
 * Worked on MP2
 * Finished MP2
+
+## For next time
+* Discuss the primary project moving forward
